@@ -12,7 +12,7 @@ export const lv: Messages = {
   meta: {
     siteName: brand.name,
     title: `${brand.name} — ${brand.tagline.lv}`,
-    description: `${brand.name} apvieno visus kontroldarbus, mājasdarbus un tavu personīgo kalendāru vienuviet.`,
+    description: `${brand.name} apvieno visus kontroldarbus, mājasdarbus un tavu personīgo kalendāru vienuviet un atgādina par katru kontroldarbu un dienu pirms mājasdarbu termiņa.`,
     ogAlt: `${brand.name} — ${brand.tagline.lv}`,
   },
 
@@ -90,7 +90,7 @@ export const lv: Messages = {
     tagline: "Visi kontroldarbi, mājasdarbi un tavs kalendārs — kopā vienuviet.",
     ctaPrimary: "Sākt bez maksas",
     ctaSecondary: "Kā tas strādā",
-    note: "Pievieno mājasdarbus, noskenējot ekrānuzņēmumu, ielīmējot tekstu vai ierakstot tos pats.",
+    note: "Pievieno kontroldarbus un mājasdarbus, noskenējot ekrānuzņēmumu, ielīmējot tekstu vai ierakstot tos pats. Saņem atgādinājumu pirms katra kontroldarba un dienu pirms mājasdarbu termiņa.",
     phoneLabel: "Mobilā lietotne: Elzas pārskats ar nākamo kontroldarbu un rītdienas mājasdarbiem",
     cards: {
       math: { title: "Matemātikas kontroldarbs", meta: "Ceturtdien" },
@@ -107,16 +107,16 @@ export const lv: Messages = {
     stepsLabel: "Soļi",
     steps: [
       {
-        title: "Noskenē vai ieraksti mājasdarbus",
-        body: "Uzņem mājasdarbu ekrānuzņēmumu, ielīmē tekstu vai ieraksti pats. Katru uzdevumu pārbaudi pirms saglabāšanas.",
+        title: "Pievieno kontroldarbus un mājasdarbus",
+        body: "Noskenē ekrānuzņēmumu, ielīmē tekstu vai ieraksti pats. Katru ierakstu pārbaudi pirms saglabāšanas.",
       },
       {
         title: "Pievieno savu kalendāru",
         body: "Treniņi, nodarbības un plāni no tava personīgā kalendāra ir blakus mācību darbiem.",
       },
       {
-        title: "Redzi visu vienuviet",
-        body: "Viens skats uz visiem kontroldarbiem, mājasdarbiem un plāniem. Ar Premium nākamais kontroldarbs ir tieši sākuma ekrānā.",
+        title: "Saņem atgādinājumus laikā",
+        body: "Atgādinājums trīs dienas pirms katra kontroldarba un vēlreiz iepriekšējā vakarā, kā arī vakarā pirms mājasdarbu termiņa. Viss vienā skatā kopā ar taviem plāniem.",
       },
     ],
     diary: {
@@ -233,7 +233,7 @@ export const lv: Messages = {
       features: [
         "Mājasdarbi, kontroldarbi un kalendārs vienuviet",
         "Noskenē ekrānuzņēmumus, ielīmē tekstu vai ieraksti pats",
-        "Atgādinājumi pirms kontroldarbiem un termiņiem",
+        "Atgādinājumi pirms katra kontroldarba un dienu pirms mājasdarbu termiņa",
         "Nākamā kontroldarba logrīks sākuma ekrānā",
         "AI asistents, 10 ziņas dienā",
         "10 AI importi mēnesī",
@@ -263,7 +263,7 @@ export const lv: Messages = {
     rows: [
       { label: "Mājasdarbi, kontroldarbi un kalendārs vienuviet", free: "Iekļauts", premium: "Iekļauts" },
       { label: "Ekrānuzņēmumu skenēšana, teksta ielīmēšana, manuāla ievade, .ics imports", free: "Iekļauts", premium: "Iekļauts" },
-      { label: "Atgādinājumi pirms kontroldarbiem un termiņiem", free: "Iekļauts", premium: "Iekļauts" },
+      { label: "Atgādinājumi pirms katra kontroldarba un dienu pirms mājasdarbu termiņa", free: "Iekļauts", premium: "Iekļauts" },
       { label: "Sākuma ekrāna logrīki", free: "Nākamā kontroldarba logrīks", premium: "Visi logrīki un izmēri" },
       { label: "AI asistents", free: "10 ziņas dienā", premium: "150 ziņas dienā" },
       { label: "AI importi", free: "10 mēnesī", premium: "Līdz 1000 mēnesī" },
@@ -281,6 +281,10 @@ export const lv: Messages = {
       {
         q: `Kas ir ${brand.name}?`,
         a: `${brand.name} ir skolas lietotne skolēniem. Tā glabā tavus mājasdarbus, kontroldarbus un personīgo kalendāru vienuviet, lai tu vienmēr redzētu, kas gaidāms. Ar Premium nākamais kontroldarbs redzams arī telefona sākuma ekrānā.`,
+      },
+      {
+        q: "Kad es saņemšu atgādinājumus?",
+        a: "Trīs dienas pirms katra kontroldarba un vēlreiz iepriekšējā vakarā, kā arī vakarā pirms mājasdarbu termiņa (līdz 19:00) un stundu pirms termiņa. Atgādinājumi pienāk kā paziņojumi tavā telefonā. Iestatījumos vari ieslēgt vai izslēgt katru veidu un iestatīt klusuma stundas.",
       },
       {
         q: "Vai tas ir bez maksas? Ko dod Premium?",

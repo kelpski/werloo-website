@@ -11,7 +11,7 @@ export const en = {
   meta: {
     siteName: `${brand.name}`,
     title: `${brand.name} — ${brand.tagline.en}`,
-    description: `${brand.name} puts every test, all your homework and your personal calendar together in one place.`,
+    description: `${brand.name} puts every test, all your homework and your personal calendar together in one place, and reminds you before every test and the day before homework is due.`,
     ogAlt: `${brand.name} — ${brand.tagline.en}`,
   },
 
@@ -90,7 +90,7 @@ export const en = {
     tagline: "Every test, all your homework and your own calendar, together in one place.",
     ctaPrimary: "Get started free",
     ctaSecondary: "See how it works",
-    note: "Add homework by scanning a screenshot, pasting text or typing it in.",
+    note: "Add tests and homework by scanning a screenshot, pasting text or typing them in. You get a reminder before every test and the day before homework is due.",
     phoneLabel: "Mobile app: Elza's dashboard with her next test and tomorrow's homework",
     cards: {
       math: { title: "Mathematics test", meta: "Thursday" },
@@ -107,16 +107,16 @@ export const en = {
     stepsLabel: "Steps",
     steps: [
       {
-        title: "Scan or type in your homework",
-        body: "Take a screenshot of your homework, paste the text or type it in. You check each task before it's saved.",
+        title: "Add your tests and homework",
+        body: "Scan a screenshot, paste the text or type it in. You check each one before it's saved.",
       },
       {
         title: "Add your calendar",
         body: "Training, lessons and plans from your personal calendar sit next to your schoolwork.",
       },
       {
-        title: "See it all in one place",
-        body: "One view of every test, homework and plan. With Premium, your next test sits right on your home screen.",
+        title: "Get reminded in time",
+        body: "A reminder three days before every test and again the evening before, plus the evening before homework is due. All in one view with your own plans.",
       },
     ],
     diary: {
@@ -233,7 +233,7 @@ export const en = {
       features: [
         "Homework, tests and calendar in one place",
         "Scan screenshots, paste text or type tasks in",
-        "Reminders before tests and deadlines",
+        "Reminders before every test and the day before homework is due",
         "Next-test widget on your home screen",
         "AI assistant, 10 messages a day",
         "10 AI imports a month",
@@ -263,7 +263,7 @@ export const en = {
     rows: [
       { label: "Homework, tests and calendar in one place", free: "Included", premium: "Included" },
       { label: "Scan screenshots, paste text, type tasks in, import .ics", free: "Included", premium: "Included" },
-      { label: "Reminders before tests and deadlines", free: "Included", premium: "Included" },
+      { label: "Reminders before every test and the day before homework is due", free: "Included", premium: "Included" },
       { label: "Home-screen widgets", free: "Next-test widget", premium: "Every widget and size" },
       { label: "AI assistant", free: "10 messages a day", premium: "150 messages a day" },
       { label: "AI imports", free: "10 a month", premium: "Up to 1,000 a month" },
@@ -281,6 +281,10 @@ export const en = {
       {
         q: `What is ${brand.name}?`,
         a: `${brand.name} is a school app for students. It keeps your homework, tests and personal calendar in one place, so you always see what's coming. With Premium, your next test also sits on your phone's home screen.`,
+      },
+      {
+        q: "When do I get reminders?",
+        a: "Three days before every test and again the evening before, and the evening before homework is due (by 19:00), plus an hour before it's due. Reminders come as notifications on your phone. You can turn each type on or off and set quiet hours in settings.",
       },
       {
         q: "Is it free? What does Premium add?",

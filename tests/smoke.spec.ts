@@ -46,10 +46,12 @@ test.describe("home page", () => {
 
   test("hero describes what works today and never claims an E-klase sync", async ({ page }) => {
     await page.goto("/en");
-    await expect(page.locator("#top")).toContainText("Add homework by scanning a screenshot, pasting text or typing it in.");
+    await expect(page.locator("#top")).toContainText("Add tests and homework by scanning a screenshot, pasting text or typing them in.");
+    await expect(page.locator("#top")).toContainText("a reminder before every test and the day before homework is due");
     await expect(page.locator("main")).not.toContainText("E-klase");
     await page.goto("/lv");
     await expect(page.locator("#top")).toContainText("noskenējot ekrānuzņēmumu");
+    await expect(page.locator("#top")).toContainText("dienu pirms mājasdarbu termiņa");
     await expect(page.locator("main")).not.toContainText("E-klas");
   });
 
